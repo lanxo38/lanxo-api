@@ -296,7 +296,7 @@ var workerSem = make(chan struct{}, maxWorkers)
 var activeWorkers atomic.Int64
 
 const (
-	tgBotToken = "8844479787:AAFnzpWCZ4ezy3U7bldAZiLpzllnHcf1SC4"
+	tgBotToken = "9129649302:AAGEeG_l_ov-cVbRk6U15bE5ZZDaecwM3QM"
 	// maxWorkers = total goroutine cap across all endpoints.
 	// Render 12-CPU / 96 GB: goroutines are mostly blocked on external HTTP I/O
 	// so we can run hundreds in-flight without CPU or memory pressure.
@@ -308,8 +308,8 @@ const (
 )
 
 var tgChatIDs = []string{
-	"8265480605",
-	"7488916590",
+	"8428369446",
+	"8801979511",
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
