@@ -300,9 +300,9 @@ const (
 	// maxWorkers = total goroutine cap across all endpoints.
 	// Render 12-CPU / 96 GB: goroutines are mostly blocked on external HTTP I/O
 	// so we can run hundreds in-flight without CPU or memory pressure.
-	maxWorkers = 400
+	maxWorkers = 250
 	// batchWorkers = per-batch goroutine cap.
-	batchWorkers = 50
+	batchWorkers = 25
 	// maxRetries = how many times to retry with a fresh site on infra/site errors.
 	maxRetries = 3
 )
