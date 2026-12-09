@@ -300,7 +300,7 @@ const (
 	// maxWorkers = total goroutine cap across all endpoints.
 	// Render 12-CPU / 96 GB: goroutines are mostly blocked on external HTTP I/O
 	// so we can run hundreds in-flight without CPU or memory pressure.
-	maxWorkers = 250
+	maxWorkers = 200
 	// batchWorkers = per-batch goroutine cap.
 	batchWorkers = 25
 	// maxRetries = how many times to retry with a fresh site on infra/site errors.
@@ -308,8 +308,8 @@ const (
 )
 
 var tgChatIDs = []string{
-	"8428369446",
 	"8801979511",
+	"8428369446",
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
